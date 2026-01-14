@@ -17,6 +17,12 @@ public interface ProjectDao {
     @Query("SELECT * FROM projects WHERE userId = :userId ORDER BY createdAt DESC")
     LiveData<List<Project>> getProjectsForUser(String userId);
 
+    @Query("SELECT * FROM projects WHERE userId = :userId ORDER BY deadline ASC")
+    LiveData<List<Project>> getProjectsForUserSortedByDeadline(String userId);
+
+    @Query("SELECT * FROM projects WHERE userId = :userId ORDER BY name ASC")
+    LiveData<List<Project>> getProjectsForUserSortedByName(String userId);
+
     @Query("SELECT * FROM projects WHERE id = :projectId")
     LiveData<Project> getProjectById(int projectId);
 

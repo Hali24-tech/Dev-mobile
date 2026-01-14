@@ -1,7 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Freelancer Task Manager</string>
-    <string name="title_activity_login">Login</string>
-    <string name="title_activity_register">Register</string>
-    <string name="title_activity_main">Dashboard</string>
-    <!-- Add other strings as needed -->
+    <string name="welcome_message">Welcome!</string>
+    <string-array name="sort_options">
+        <item>Newest</item>
+        <item>Deadline</item>
+        <item>Name</item>
+    </string-array>
 </resources>

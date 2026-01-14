@@ -27,6 +27,8 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.TaskViewHolder
         void onTaskClick(Task task);
 
         void onTaskStatusChanged(Task task, boolean isDone);
+
+        void onTaskOptionsClick(Task task, View view);
     }
 
     public TaskAdapter(OnTaskClickListener listener) {
@@ -83,10 +85,15 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.TaskViewHolder
 
             itemView.setOnClickListener(v -> listener.onTaskClick(task));
             cbStatus.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                if (buttonView.isPressed()) { // Avoid triggering on bind
+                if (buttonView.isPressed()) {
                     listener.onTaskStatusChanged(task, isChecked);
                 }
             });
+
+            // Assuming btnTaskOptions is found in constructor - waiting for next step to
+            // add field
+            android.widget.ImageButton btnOptions = itemView.findViewById(R.id.btnTaskOptions);
+            btnOptions.setOnClickListener(v -> listener.onTaskOptionsClick(task, v));
         }
     }
 }

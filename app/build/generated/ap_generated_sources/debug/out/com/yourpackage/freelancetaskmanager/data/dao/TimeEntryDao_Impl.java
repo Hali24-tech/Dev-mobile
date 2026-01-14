@@ -38,7 +38,7 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "INSERT OR REPLACE INTO `time_entries` (`id`,`firestoreId`,`projectId`,`startTime`,`endTime`,`duration`) VALUES (nullif(?, 0),?,?,?,?,?)";
+        return "INSERT OR REPLACE INTO `time_entries` (`id`,`firestoreId`,`projectId`,`taskId`,`startTime`,`endTime`,`duration`) VALUES (nullif(?, 0),?,?,?,?,?,?)";
       }
 
       @Override
@@ -50,9 +50,14 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
           statement.bindString(2, entity.firestoreId);
         }
         statement.bindLong(3, entity.projectId);
-        statement.bindLong(4, entity.startTime);
-        statement.bindLong(5, entity.endTime);
-        statement.bindLong(6, entity.duration);
+        if (entity.taskId == null) {
+          statement.bindNull(4);
+        } else {
+          statement.bindLong(4, entity.taskId);
+        }
+        statement.bindLong(5, entity.startTime);
+        statement.bindLong(6, entity.endTime);
+        statement.bindLong(7, entity.duration);
       }
     };
     this.__deletionAdapterOfTimeEntry = new EntityDeletionOrUpdateAdapter<TimeEntry>(__db) {
@@ -71,7 +76,7 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "UPDATE OR ABORT `time_entries` SET `id` = ?,`firestoreId` = ?,`projectId` = ?,`startTime` = ?,`endTime` = ?,`duration` = ? WHERE `id` = ?";
+        return "UPDATE OR ABORT `time_entries` SET `id` = ?,`firestoreId` = ?,`projectId` = ?,`taskId` = ?,`startTime` = ?,`endTime` = ?,`duration` = ? WHERE `id` = ?";
       }
 
       @Override
@@ -83,10 +88,15 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
           statement.bindString(2, entity.firestoreId);
         }
         statement.bindLong(3, entity.projectId);
-        statement.bindLong(4, entity.startTime);
-        statement.bindLong(5, entity.endTime);
-        statement.bindLong(6, entity.duration);
-        statement.bindLong(7, entity.id);
+        if (entity.taskId == null) {
+          statement.bindNull(4);
+        } else {
+          statement.bindLong(4, entity.taskId);
+        }
+        statement.bindLong(5, entity.startTime);
+        statement.bindLong(6, entity.endTime);
+        statement.bindLong(7, entity.duration);
+        statement.bindLong(8, entity.id);
       }
     };
   }
@@ -143,6 +153,7 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
           final int _cursorIndexOfId = CursorUtil.getColumnIndexOrThrow(_cursor, "id");
           final int _cursorIndexOfFirestoreId = CursorUtil.getColumnIndexOrThrow(_cursor, "firestoreId");
           final int _cursorIndexOfProjectId = CursorUtil.getColumnIndexOrThrow(_cursor, "projectId");
+          final int _cursorIndexOfTaskId = CursorUtil.getColumnIndexOrThrow(_cursor, "taskId");
           final int _cursorIndexOfStartTime = CursorUtil.getColumnIndexOrThrow(_cursor, "startTime");
           final int _cursorIndexOfEndTime = CursorUtil.getColumnIndexOrThrow(_cursor, "endTime");
           final int _cursorIndexOfDuration = CursorUtil.getColumnIndexOrThrow(_cursor, "duration");
@@ -157,6 +168,64 @@ public final class TimeEntryDao_Impl implements TimeEntryDao {
               _item.firestoreId = _cursor.getString(_cursorIndexOfFirestoreId);
             }
             _item.projectId = _cursor.getInt(_cursorIndexOfProjectId);
+            if (_cursor.isNull(_cursorIndexOfTaskId)) {
+              _item.taskId = null;
+            } else {
+              _item.taskId = _cursor.getInt(_cursorIndexOfTaskId);
+            }
+            _item.startTime = _cursor.getLong(_cursorIndexOfStartTime);
+            _item.endTime = _cursor.getLong(_cursorIndexOfEndTime);
+            _item.duration = _cursor.getLong(_cursorIndexOfDuration);
+            _result.add(_item);
+          }
+          return _result;
+        } finally {
+          _cursor.close();
+        }
+      }
+
+      @Override
+      protected void finalize() {
+        _statement.release();
+      }
+    });
+  }
+
+  @Override
+  public LiveData<List<TimeEntry>> getTimeEntriesForTask(final int taskId) {
+    final String _sql = "SELECT * FROM time_entries WHERE taskId = ? ORDER BY startTime DESC";
+    final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
+    int _argIndex = 1;
+    _statement.bindLong(_argIndex, taskId);
+    return __db.getInvalidationTracker().createLiveData(new String[] {"time_entries"}, false, new Callable<List<TimeEntry>>() {
+      @Override
+      @Nullable
+      public List<TimeEntry> call() throws Exception {
+        final Cursor _cursor = DBUtil.query(__db, _statement, false, null);
+        try {
+          final int _cursorIndexOfId = CursorUtil.getColumnIndexOrThrow(_cursor, "id");
+          final int _cursorIndexOfFirestoreId = CursorUtil.getColumnIndexOrThrow(_cursor, "firestoreId");
+          final int _cursorIndexOfProjectId = CursorUtil.getColumnIndexOrThrow(_cursor, "projectId");
+          final int _cursorIndexOfTaskId = CursorUtil.getColumnIndexOrThrow(_cursor, "taskId");
+          final int _cursorIndexOfStartTime = CursorUtil.getColumnIndexOrThrow(_cursor, "startTime");
+          final int _cursorIndexOfEndTime = CursorUtil.getColumnIndexOrThrow(_cursor, "endTime");
+          final int _cursorIndexOfDuration = CursorUtil.getColumnIndexOrThrow(_cursor, "duration");
+          final List<TimeEntry> _result = new ArrayList<TimeEntry>(_cursor.getCount());
+          while (_cursor.moveToNext()) {
+            final TimeEntry _item;
+            _item = new TimeEntry();
+            _item.id = _cursor.getInt(_cursorIndexOfId);
+            if (_cursor.isNull(_cursorIndexOfFirestoreId)) {
+              _item.firestoreId = null;
+            } else {
+              _item.firestoreId = _cursor.getString(_cursorIndexOfFirestoreId);
+            }
+            _item.projectId = _cursor.getInt(_cursorIndexOfProjectId);
+            if (_cursor.isNull(_cursorIndexOfTaskId)) {
+              _item.taskId = null;
+            } else {
+              _item.taskId = _cursor.getInt(_cursorIndexOfTaskId);
+            }
             _item.startTime = _cursor.getLong(_cursorIndexOfStartTime);
             _item.endTime = _cursor.getLong(_cursorIndexOfEndTime);
             _item.duration = _cursor.getLong(_cursorIndexOfDuration);

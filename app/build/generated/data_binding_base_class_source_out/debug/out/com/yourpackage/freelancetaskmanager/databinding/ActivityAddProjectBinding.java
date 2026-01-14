@@ -10,6 +10,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.Toolbar;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.yourpackage.freelancetaskmanager.R;
@@ -40,12 +41,18 @@ public final class ActivityAddProjectBinding implements ViewBinding {
   public final EditText etName;
 
   @NonNull
+  public final Toolbar toolbar;
+
+  @NonNull
   public final TextView tvSelectedDeadline;
+
+  @NonNull
+  public final TextView tvTitle;
 
   private ActivityAddProjectBinding(@NonNull ScrollView rootView, @NonNull Button btnDeadline,
       @NonNull Button btnSave, @NonNull EditText etBudget, @NonNull EditText etClient,
-      @NonNull EditText etDescription, @NonNull EditText etName,
-      @NonNull TextView tvSelectedDeadline) {
+      @NonNull EditText etDescription, @NonNull EditText etName, @NonNull Toolbar toolbar,
+      @NonNull TextView tvSelectedDeadline, @NonNull TextView tvTitle) {
     this.rootView = rootView;
     this.btnDeadline = btnDeadline;
     this.btnSave = btnSave;
@@ -53,7 +60,9 @@ public final class ActivityAddProjectBinding implements ViewBinding {
     this.etClient = etClient;
     this.etDescription = etDescription;
     this.etName = etName;
+    this.toolbar = toolbar;
     this.tvSelectedDeadline = tvSelectedDeadline;
+    this.tvTitle = tvTitle;
   }
 
   @Override
@@ -119,14 +128,26 @@ public final class ActivityAddProjectBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.toolbar;
+      Toolbar toolbar = ViewBindings.findChildViewById(rootView, id);
+      if (toolbar == null) {
+        break missingId;
+      }
+
       id = R.id.tvSelectedDeadline;
       TextView tvSelectedDeadline = ViewBindings.findChildViewById(rootView, id);
       if (tvSelectedDeadline == null) {
         break missingId;
       }
 
+      id = R.id.tvTitle;
+      TextView tvTitle = ViewBindings.findChildViewById(rootView, id);
+      if (tvTitle == null) {
+        break missingId;
+      }
+
       return new ActivityAddProjectBinding((ScrollView) rootView, btnDeadline, btnSave, etBudget,
-          etClient, etDescription, etName, tvSelectedDeadline);
+          etClient, etDescription, etName, toolbar, tvSelectedDeadline, tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

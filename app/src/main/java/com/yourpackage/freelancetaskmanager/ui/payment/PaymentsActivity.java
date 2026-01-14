@@ -19,7 +19,12 @@ public class PaymentsActivity extends AppCompatActivity {
 
     private int projectId;
     private ProjectViewModel viewModel;
+
     private PaymentAdapter adapter;
+    private android.widget.ProgressBar pbBudget;
+    private TextView tvBudget;
+    private double currentBudget = 0.0;
+    private double currentTotal = 0.0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -30,6 +35,9 @@ public class PaymentsActivity extends AppCompatActivity {
         viewModel = new ViewModelProvider(this).get(ProjectViewModel.class);
 
         TextView tvTotal = findViewById(R.id.tvTotalEarnings);
+        tvBudget = findViewById(R.id.tvProjectBudget);
+        pbBudget = findViewById(R.id.pbBudgetProgress);
+
         EditText etAmount = findViewById(R.id.etAmount);
         Button btnAdd = findViewById(R.id.btnAddPayment);
         RecyclerView rv = findViewById(R.id.rvPayments);
@@ -44,7 +52,17 @@ public class PaymentsActivity extends AppCompatActivity {
             });
 
             viewModel.getTotalPaymentsForProject(projectId).observe(this, total -> {
-                tvTotal.setText("Total: $" + String.format("%.2f", total != null ? total : 0.0));
+                currentTotal = total != null ? total : 0.0;
+                tvTotal.setText("Received: $" + String.format("%.2f", currentTotal));
+                updateProgress();
+            });
+
+            viewModel.getProjectById(projectId).observe(this, project -> {
+                if (project != null) {
+                    currentBudget = project.budget;
+                    tvBudget.setText("Budget: $" + String.format("%.2f", currentBudget));
+                    updateProgress();
+                }
             });
         }
 
@@ -63,5 +81,15 @@ public class PaymentsActivity extends AppCompatActivity {
                 Toast.makeText(this, "Enter amount", Toast.LENGTH_SHORT).show();
             }
         });
+
+    }
+
+    private void updateProgress() {
+        if (currentBudget > 0) {
+            int progress = (int) ((currentTotal / currentBudget) * 100);
+            pbBudget.setProgress(progress);
+        } else {
+            pbBudget.setProgress(0);
+        }
     }
 }

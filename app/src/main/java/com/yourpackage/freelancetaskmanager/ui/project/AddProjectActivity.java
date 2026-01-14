@@ -31,6 +31,9 @@ public class AddProjectActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_add_project);
 
+        androidx.appcompat.widget.Toolbar toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+
         viewModel = new ViewModelProvider(this).get(ProjectViewModel.class);
 
         etName = findViewById(R.id.etName);
@@ -45,10 +48,61 @@ public class AddProjectActivity extends AppCompatActivity {
         btnDeadline.setOnClickListener(v -> showDatePicker());
 
         btnSave.setOnClickListener(v -> saveProject());
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        }
+
+        if (getIntent().hasExtra("PROJECT_ID")) {
+            projectId = getIntent().getIntExtra("PROJECT_ID", -1);
+            if (projectId != -1 && getIntent().hasExtra("PROJECT_NAME")) {
+                etName.setText(getIntent().getStringExtra("PROJECT_NAME"));
+                etClient.setText(getIntent().getStringExtra("PROJECT_CLIENT"));
+                etDescription.setText(getIntent().getStringExtra("PROJECT_DESC"));
+                // Budget and deadline might need fetching or passing. For now, we assume user
+                // re-enters or we pass them if stored.
+                // Assuming we don't have them in intent, we leave them or fetch via ViewModel?
+                // Fetching via ViewModel is safer but async.
+                // Let's rely on basic info update for now, or fetch.
+                // Fetching implies observing.
+                viewModel.getProjectById(projectId).observe(this, project -> {
+                    if (project != null) {
+                        etName.setText(project.name);
+                        etClient.setText(project.client);
+                        etDescription.setText(project.description);
+                        etBudget.setText(String.valueOf(project.budget));
+                        deadlineInMillis = project.deadline;
+                        createdAt = project.createdAt; // Capture createdAt
+                        SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
+                        tvDeadline.setText(sdf.format(new java.util.Date(deadlineInMillis)));
+                        ((Button) findViewById(R.id.btnSave)).setText("Update Project");
+                        ((android.widget.TextView) findViewById(R.id.tvTitle)).setText("Edit Project"); // Assuming
+                                                                                                        // title view
+                                                                                                        // exists or
+                                                                                                        // header
+                        if (getSupportActionBar() != null)
+                            getSupportActionBar().setTitle("Edit Project");
+                    }
+                });
+            }
+        }
+    }
+
+    private int projectId = -1;
+
+    @Override
+    public boolean onOptionsItemSelected(@androidx.annotation.NonNull android.view.MenuItem item) {
+        if (item.getItemId() == android.R.id.home) {
+            finish();
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 
     private void showDatePicker() {
         Calendar calendar = Calendar.getInstance();
+        if (deadlineInMillis != 0) {
+            calendar.setTimeInMillis(deadlineInMillis);
+        }
         new DatePickerDialog(this, (view, year, month, dayOfMonth) -> {
             calendar.set(year, month, dayOfMonth);
             deadlineInMillis = calendar.getTimeInMillis();
@@ -74,9 +128,33 @@ public class AddProjectActivity extends AppCompatActivity {
         project.description = etDescription.getText().toString().trim();
         project.budget = !budgetStr.isEmpty() ? Double.parseDouble(budgetStr) : 0.0;
         project.deadline = deadlineInMillis;
-        project.createdAt = System.currentTimeMillis();
 
-        viewModel.insertProject(project);
+        if (projectId != -1) {
+            project.id = projectId; // Preserve ID
+            // createdAt should be preserved. We need to fetch it or pass it.
+            // If we don't set it, it might be 0.
+            // Best to fetch original project first.
+            // But assume update queries only update specified fields? Room @Update updates
+            // all fields by default.
+            // We must preserve createdAt.
+            // Since we observe project, we can store createdAt.
+        } else {
+            project.createdAt = System.currentTimeMillis();
+        }
+
+        if (projectId != -1) {
+            // We need createdAt.
+            // Quick hack: if we observed it, we have it.
+            // But saveProject might run before observe? No, user has to click.
+            // Let's store createdAt in a field.
+            if (createdAt != 0)
+                project.createdAt = createdAt;
+            viewModel.updateProject(project);
+        } else {
+            viewModel.insertProject(project);
+        }
         finish();
     }
+
+    private long createdAt = 0; // Field to store createdAt
 }

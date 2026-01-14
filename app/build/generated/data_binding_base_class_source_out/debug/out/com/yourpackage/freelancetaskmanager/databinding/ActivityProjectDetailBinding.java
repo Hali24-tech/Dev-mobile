@@ -6,10 +6,12 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.FrameLayout;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.Toolbar;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.yourpackage.freelancetaskmanager.R;
@@ -20,6 +22,9 @@ import java.lang.String;
 public final class ActivityProjectDetailBinding implements ViewBinding {
   @NonNull
   private final LinearLayout rootView;
+
+  @NonNull
+  public final ImageButton btnEditProject;
 
   @NonNull
   public final Button btnViewPayments;
@@ -34,6 +39,9 @@ public final class ActivityProjectDetailBinding implements ViewBinding {
   public final FrameLayout detailContainer;
 
   @NonNull
+  public final Toolbar toolbar;
+
+  @NonNull
   public final TextView tvDetailClient;
 
   @NonNull
@@ -43,14 +51,18 @@ public final class ActivityProjectDetailBinding implements ViewBinding {
   public final TextView tvDetailTitle;
 
   private ActivityProjectDetailBinding(@NonNull LinearLayout rootView,
-      @NonNull Button btnViewPayments, @NonNull Button btnViewTasks, @NonNull Button btnViewTime,
-      @NonNull FrameLayout detailContainer, @NonNull TextView tvDetailClient,
-      @NonNull TextView tvDetailDesc, @NonNull TextView tvDetailTitle) {
+      @NonNull ImageButton btnEditProject, @NonNull Button btnViewPayments,
+      @NonNull Button btnViewTasks, @NonNull Button btnViewTime,
+      @NonNull FrameLayout detailContainer, @NonNull Toolbar toolbar,
+      @NonNull TextView tvDetailClient, @NonNull TextView tvDetailDesc,
+      @NonNull TextView tvDetailTitle) {
     this.rootView = rootView;
+    this.btnEditProject = btnEditProject;
     this.btnViewPayments = btnViewPayments;
     this.btnViewTasks = btnViewTasks;
     this.btnViewTime = btnViewTime;
     this.detailContainer = detailContainer;
+    this.toolbar = toolbar;
     this.tvDetailClient = tvDetailClient;
     this.tvDetailDesc = tvDetailDesc;
     this.tvDetailTitle = tvDetailTitle;
@@ -83,6 +95,12 @@ public final class ActivityProjectDetailBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnEditProject;
+      ImageButton btnEditProject = ViewBindings.findChildViewById(rootView, id);
+      if (btnEditProject == null) {
+        break missingId;
+      }
+
       id = R.id.btnViewPayments;
       Button btnViewPayments = ViewBindings.findChildViewById(rootView, id);
       if (btnViewPayments == null) {
@@ -107,6 +125,12 @@ public final class ActivityProjectDetailBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.toolbar;
+      Toolbar toolbar = ViewBindings.findChildViewById(rootView, id);
+      if (toolbar == null) {
+        break missingId;
+      }
+
       id = R.id.tvDetailClient;
       TextView tvDetailClient = ViewBindings.findChildViewById(rootView, id);
       if (tvDetailClient == null) {
@@ -125,8 +149,9 @@ public final class ActivityProjectDetailBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityProjectDetailBinding((LinearLayout) rootView, btnViewPayments,
-          btnViewTasks, btnViewTime, detailContainer, tvDetailClient, tvDetailDesc, tvDetailTitle);
+      return new ActivityProjectDetailBinding((LinearLayout) rootView, btnEditProject,
+          btnViewPayments, btnViewTasks, btnViewTime, detailContainer, toolbar, tvDetailClient,
+          tvDetailDesc, tvDetailTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

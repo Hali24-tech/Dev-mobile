@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="sort_options">
+        <item>Newest</item>
+        <item>Deadline</item>
+        <item>Name</item>
+    </string-array>
     <color name="black">#FF000000</color>
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
@@ -14,9 +19,7 @@
     <string name="google_crash_reporting_api_key" translatable="false">AIzaSyANZxaHfavPjyDpu_A8cVtIiDkqE57os1c</string>
     <string name="google_storage_bucket" translatable="false">freelancertaskmanager-dc23c.firebasestorage.app</string>
     <string name="project_id" translatable="false">freelancertaskmanager-dc23c</string>
-    <string name="title_activity_login">Login</string>
-    <string name="title_activity_main">Dashboard</string>
-    <string name="title_activity_register">Register</string>
+    <string name="welcome_message">Welcome!</string>
     <style name="Theme.FreelancerTaskManager" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         
         <item name="colorPrimary">@color/purple_500</item>

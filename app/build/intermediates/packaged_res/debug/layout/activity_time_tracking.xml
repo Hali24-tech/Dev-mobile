@@ -6,12 +6,16 @@
     android:padding="16dp"
     android:gravity="center_horizontal">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:text="Time Tracker"
         android:textSize="24sp"
-        android:layout_marginBottom="32dp"/>
+        android:layout_marginBottom="16dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginBottom="16dp"/>
 
     <Chronometer
         android:id="@+id/chronometer"
@@ -45,6 +49,13 @@
             android:backgroundTint="@android:color/holo_red_dark"
             android:enabled="false"/>
     </LinearLayout>
+
+    <Button
+        android:id="@+id/btnManualEntry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manual Entry"
+        android:layout_marginTop="16dp"/>
     
     <TextView
         android:layout_width="match_parent"

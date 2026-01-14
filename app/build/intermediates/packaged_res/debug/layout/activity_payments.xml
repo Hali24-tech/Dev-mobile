@@ -13,10 +13,27 @@
         android:layout_marginBottom="16dp"/>
 
     <TextView
+        android:id="@+id/tvProjectBudget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Budget: $0.00"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/pbBudgetProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:max="100"
+        android:progress="0"/>
+
+    <TextView
         android:id="@+id/tvTotalEarnings"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Total: $0.00"
+        android:text="Received: $0.00"
         android:textSize="18sp"
         android:textStyle="bold"
         android:background="#E0E0E0"

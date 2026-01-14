@@ -55,6 +55,29 @@ public class TaskListFragment extends Fragment {
                 task.status = isDone ? "DONE" : "IN_PROGRESS";
                 viewModel.updateTask(task);
             }
+
+            @Override
+            public void onTaskOptionsClick(Task task, View view) {
+                android.widget.PopupMenu popup = new android.widget.PopupMenu(getContext(), view);
+                popup.getMenu().add("Edit");
+                popup.getMenu().add("Delete");
+                popup.setOnMenuItemClickListener(item -> {
+                    if (item.getTitle().equals("Edit")) {
+                        Intent intent = new Intent(getContext(), AddTaskActivity.class);
+                        intent.putExtra("PROJECT_ID", projectId);
+                        intent.putExtra("TASK_ID", task.id);
+                        intent.putExtra("TASK_TITLE", task.title);
+                        intent.putExtra("TASK_DESC", task.description);
+                        intent.putExtra("TASK_DEADLINE", task.deadline);
+                        intent.putExtra("TASK_STATUS", task.status);
+                        startActivity(intent);
+                    } else if (item.getTitle().equals("Delete")) {
+                        viewModel.deleteTask(task);
+                    }
+                    return true;
+                });
+                popup.show();
+            }
         });
         recyclerView.setAdapter(adapter);
 

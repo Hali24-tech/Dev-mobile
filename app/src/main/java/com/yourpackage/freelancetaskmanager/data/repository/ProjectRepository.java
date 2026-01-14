@@ -36,6 +36,14 @@ public class ProjectRepository {
         return projectDao.getProjectsForUser(userId);
     }
 
+    public LiveData<List<Project>> getProjectsForUserSortedByName(String userId) {
+        return projectDao.getProjectsForUserSortedByName(userId);
+    }
+
+    public LiveData<List<Project>> getProjectsForUserSortedByDeadline(String userId) {
+        return projectDao.getProjectsForUserSortedByDeadline(userId);
+    }
+
     public LiveData<Project> getProjectById(int projectId) {
         return projectDao.getProjectById(projectId);
     }
@@ -45,6 +53,10 @@ public class ProjectRepository {
             projectDao.insert(project);
             // TODO: Trigger Cloud Sync here
         });
+    }
+
+    public void updateProject(Project project) {
+        AppDatabase.databaseWriteExecutor.execute(() -> projectDao.update(project));
     }
 
     public void deleteProject(Project project) {
@@ -62,6 +74,10 @@ public class ProjectRepository {
 
     public void updateTask(Task task) {
         AppDatabase.databaseWriteExecutor.execute(() -> taskDao.update(task));
+    }
+
+    public void deleteTask(Task task) {
+        AppDatabase.databaseWriteExecutor.execute(() -> taskDao.delete(task));
     }
 
     // Time Entries

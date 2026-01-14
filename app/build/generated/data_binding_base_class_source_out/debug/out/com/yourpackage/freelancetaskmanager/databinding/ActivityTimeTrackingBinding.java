@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.Chronometer;
 import android.widget.LinearLayout;
+import android.widget.Spinner;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
@@ -22,6 +23,9 @@ public final class ActivityTimeTrackingBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final Button btnManualEntry;
+
+  @NonNull
   public final Button btnStartTimer;
 
   @NonNull
@@ -33,14 +37,20 @@ public final class ActivityTimeTrackingBinding implements ViewBinding {
   @NonNull
   public final RecyclerView rvTimeEntries;
 
-  private ActivityTimeTrackingBinding(@NonNull LinearLayout rootView, @NonNull Button btnStartTimer,
-      @NonNull Button btnStopTimer, @NonNull Chronometer chronometer,
-      @NonNull RecyclerView rvTimeEntries) {
+  @NonNull
+  public final Spinner spinnerTask;
+
+  private ActivityTimeTrackingBinding(@NonNull LinearLayout rootView,
+      @NonNull Button btnManualEntry, @NonNull Button btnStartTimer, @NonNull Button btnStopTimer,
+      @NonNull Chronometer chronometer, @NonNull RecyclerView rvTimeEntries,
+      @NonNull Spinner spinnerTask) {
     this.rootView = rootView;
+    this.btnManualEntry = btnManualEntry;
     this.btnStartTimer = btnStartTimer;
     this.btnStopTimer = btnStopTimer;
     this.chronometer = chronometer;
     this.rvTimeEntries = rvTimeEntries;
+    this.spinnerTask = spinnerTask;
   }
 
   @Override
@@ -70,6 +80,12 @@ public final class ActivityTimeTrackingBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnManualEntry;
+      Button btnManualEntry = ViewBindings.findChildViewById(rootView, id);
+      if (btnManualEntry == null) {
+        break missingId;
+      }
+
       id = R.id.btnStartTimer;
       Button btnStartTimer = ViewBindings.findChildViewById(rootView, id);
       if (btnStartTimer == null) {
@@ -94,8 +110,14 @@ public final class ActivityTimeTrackingBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityTimeTrackingBinding((LinearLayout) rootView, btnStartTimer, btnStopTimer,
-          chronometer, rvTimeEntries);
+      id = R.id.spinnerTask;
+      Spinner spinnerTask = ViewBindings.findChildViewById(rootView, id);
+      if (spinnerTask == null) {
+        break missingId;
+      }
+
+      return new ActivityTimeTrackingBinding((LinearLayout) rootView, btnManualEntry, btnStartTimer,
+          btnStopTimer, chronometer, rvTimeEntries, spinnerTask);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -43,6 +43,22 @@ public class MainActivity extends AppCompatActivity {
             startActivity(new Intent(this, LoginActivity.class));
             finish();
             return true;
+        } else if (item.getItemId() == R.id.action_test_notification) {
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU) {
+                if (androidx.core.content.ContextCompat.checkSelfPermission(this,
+                        android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                    androidx.core.app.ActivityCompat.requestPermissions(this,
+                            new String[] { android.Manifest.permission.POST_NOTIFICATIONS }, 101);
+                    return true;
+                }
+            }
+            androidx.work.OneTimeWorkRequest testRequest = new androidx.work.OneTimeWorkRequest.Builder(
+                    com.yourpackage.freelancetaskmanager.utils.DeadlineWorker.class)
+                    .build();
+            androidx.work.WorkManager.getInstance(this).enqueue(testRequest);
+            android.widget.Toast.makeText(this, "Notification check triggered...", android.widget.Toast.LENGTH_SHORT)
+                    .show();
+            return true;
         }
         return super.onOptionsItemSelected(item);
     }

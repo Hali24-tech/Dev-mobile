@@ -17,6 +17,9 @@ public interface TimeEntryDao {
     @Query("SELECT * FROM time_entries WHERE projectId = :projectId ORDER BY startTime DESC")
     LiveData<List<TimeEntry>> getTimeEntriesForProject(int projectId);
 
+    @Query("SELECT * FROM time_entries WHERE taskId = :taskId ORDER BY startTime DESC")
+    LiveData<List<TimeEntry>> getTimeEntriesForTask(int taskId);
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     long insert(TimeEntry timeEntry);
 

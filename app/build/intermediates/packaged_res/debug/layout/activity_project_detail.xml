@@ -1,38 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <LinearLayout
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:padding="16dp"
-        android:background="?attr/colorPrimaryContainer">
+        android:background="@android:color/holo_blue_light">
 
-        <TextView
-            android:id="@+id/tvDetailTitle"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:text="Project Title" />
+            android:orientation="vertical"
+            android:layout_toStartOf="@+id/btnEditProject">
 
-        <TextView
-            android:id="@+id/tvDetailClient"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Client Name"
-            android:layout_marginTop="4dp"/>
+            <TextView
+                android:id="@+id/tvDetailTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:text="Project Title"
+                android:textColor="@android:color/white"/>
+
+            <TextView
+                android:id="@+id/tvDetailClient"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Client Name"
+                android:layout_marginTop="4dp"
+                android:textColor="@android:color/white"/>
             
-        <TextView
-            android:id="@+id/tvDetailDesc"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Description..."
-            android:layout_marginTop="8dp"/>
-    </LinearLayout>
+            <TextView
+                android:id="@+id/tvDetailDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Description..."
+                android:layout_marginTop="8dp"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnEditProject"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_edit"
+            android:contentDescription="Edit Project" />
+            
+    </RelativeLayout>
 
     <LinearLayout
         android:layout_width="match_parent"

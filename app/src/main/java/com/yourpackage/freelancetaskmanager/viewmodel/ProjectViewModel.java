@@ -28,12 +28,24 @@ public class ProjectViewModel extends AndroidViewModel {
         return repository.getProjectsForUser(userId);
     }
 
+    public LiveData<List<Project>> getProjectsForUserSortedByDeadline(String userId) {
+        return repository.getProjectsForUserSortedByDeadline(userId);
+    }
+
+    public LiveData<List<Project>> getProjectsForUserSortedByName(String userId) {
+        return repository.getProjectsForUserSortedByName(userId);
+    }
+
     public LiveData<Project> getProjectById(int projectId) {
         return repository.getProjectById(projectId);
     }
 
     public void insertProject(Project project) {
         repository.insertProject(project);
+    }
+
+    public void updateProject(Project project) {
+        repository.updateProject(project);
     }
 
     public void deleteProject(Project project) {
@@ -51,6 +63,10 @@ public class ProjectViewModel extends AndroidViewModel {
 
     public void updateTask(Task task) {
         repository.updateTask(task);
+    }
+
+    public void deleteTask(Task task) {
+        repository.deleteTask(task);
     }
 
     // Time

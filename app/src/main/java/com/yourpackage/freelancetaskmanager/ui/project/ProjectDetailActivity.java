@@ -27,6 +27,9 @@ public class ProjectDetailActivity extends AppCompatActivity {
         projectId = getIntent().getIntExtra("PROJECT_ID", -1);
         viewModel = new ViewModelProvider(this).get(ProjectViewModel.class);
 
+        androidx.appcompat.widget.Toolbar toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+
         TextView tvTitle = findViewById(R.id.tvDetailTitle);
         TextView tvClient = findViewById(R.id.tvDetailClient);
         TextView tvDesc = findViewById(R.id.tvDetailDesc);
@@ -76,5 +79,37 @@ public class ProjectDetailActivity extends AppCompatActivity {
                     .replace(R.id.detailContainer, fragment)
                     .commit();
         });
+        // Back button support
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setTitle("Project Details");
+        }
+
+        android.widget.ImageButton btnEdit = findViewById(R.id.btnEditProject);
+        btnEdit.setOnClickListener(v -> {
+            Intent intent = new Intent(this, com.yourpackage.freelancetaskmanager.ui.project.AddProjectActivity.class);
+            intent.putExtra("PROJECT_ID", projectId);
+            // We need to pass current values to pre-fill
+            TextView tTitle = findViewById(R.id.tvDetailTitle);
+            TextView tClient = findViewById(R.id.tvDetailClient);
+            TextView tDesc = findViewById(R.id.tvDetailDesc);
+            intent.putExtra("PROJECT_NAME", tTitle.getText().toString());
+            intent.putExtra("PROJECT_CLIENT", tClient.getText().toString());
+            intent.putExtra("PROJECT_DESC", tDesc.getText().toString());
+            // Need deadline too? It's not in the UI here. We'll fetch it in
+            // AddProjectActivity or pass it if we store it.
+            // For now, let AddProjectActivity fetch it if needed, or we rely on UI values.
+            // Be safer to reload in AddProjectActivity or pass mostly correct data.
+            startActivity(intent);
+        });
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(@androidx.annotation.NonNull android.view.MenuItem item) {
+        if (item.getItemId() == android.R.id.home) {
+            finish(); // Go back
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
     }
 }

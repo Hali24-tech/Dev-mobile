@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CheckBox;
+import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -21,6 +22,9 @@ public final class ItemTaskBinding implements ViewBinding {
   private final CardView rootView;
 
   @NonNull
+  public final ImageButton btnTaskOptions;
+
+  @NonNull
   public final CheckBox cbTaskStatus;
 
   @NonNull
@@ -29,9 +33,11 @@ public final class ItemTaskBinding implements ViewBinding {
   @NonNull
   public final TextView tvTaskTitle;
 
-  private ItemTaskBinding(@NonNull CardView rootView, @NonNull CheckBox cbTaskStatus,
-      @NonNull TextView tvTaskDeadline, @NonNull TextView tvTaskTitle) {
+  private ItemTaskBinding(@NonNull CardView rootView, @NonNull ImageButton btnTaskOptions,
+      @NonNull CheckBox cbTaskStatus, @NonNull TextView tvTaskDeadline,
+      @NonNull TextView tvTaskTitle) {
     this.rootView = rootView;
+    this.btnTaskOptions = btnTaskOptions;
     this.cbTaskStatus = cbTaskStatus;
     this.tvTaskDeadline = tvTaskDeadline;
     this.tvTaskTitle = tvTaskTitle;
@@ -64,6 +70,12 @@ public final class ItemTaskBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnTaskOptions;
+      ImageButton btnTaskOptions = ViewBindings.findChildViewById(rootView, id);
+      if (btnTaskOptions == null) {
+        break missingId;
+      }
+
       id = R.id.cbTaskStatus;
       CheckBox cbTaskStatus = ViewBindings.findChildViewById(rootView, id);
       if (cbTaskStatus == null) {
@@ -82,7 +94,8 @@ public final class ItemTaskBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemTaskBinding((CardView) rootView, cbTaskStatus, tvTaskDeadline, tvTaskTitle);
+      return new ItemTaskBinding((CardView) rootView, btnTaskOptions, cbTaskStatus, tvTaskDeadline,
+          tvTaskTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -4,6 +4,7 @@ package com.yourpackage.freelancetaskmanager.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Spinner;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
@@ -26,11 +27,16 @@ public final class FragmentProjectListBinding implements ViewBinding {
   @NonNull
   public final RecyclerView recyclerView;
 
+  @NonNull
+  public final Spinner spinnerSort;
+
   private FragmentProjectListBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull FloatingActionButton fabAddProject, @NonNull RecyclerView recyclerView) {
+      @NonNull FloatingActionButton fabAddProject, @NonNull RecyclerView recyclerView,
+      @NonNull Spinner spinnerSort) {
     this.rootView = rootView;
     this.fabAddProject = fabAddProject;
     this.recyclerView = recyclerView;
+    this.spinnerSort = spinnerSort;
   }
 
   @Override
@@ -72,8 +78,14 @@ public final class FragmentProjectListBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.spinnerSort;
+      Spinner spinnerSort = ViewBindings.findChildViewById(rootView, id);
+      if (spinnerSort == null) {
+        break missingId;
+      }
+
       return new FragmentProjectListBinding((CoordinatorLayout) rootView, fabAddProject,
-          recyclerView);
+          recyclerView, spinnerSort);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

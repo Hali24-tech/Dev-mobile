@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.Spinner;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -34,16 +35,20 @@ public final class ActivityAddTaskBinding implements ViewBinding {
   public final EditText etTaskTitle;
 
   @NonNull
+  public final Spinner spinnerStatus;
+
+  @NonNull
   public final TextView tvTaskDeadline;
 
   private ActivityAddTaskBinding(@NonNull LinearLayout rootView, @NonNull Button btnSaveTask,
       @NonNull Button btnTaskDeadline, @NonNull EditText etTaskDesc, @NonNull EditText etTaskTitle,
-      @NonNull TextView tvTaskDeadline) {
+      @NonNull Spinner spinnerStatus, @NonNull TextView tvTaskDeadline) {
     this.rootView = rootView;
     this.btnSaveTask = btnSaveTask;
     this.btnTaskDeadline = btnTaskDeadline;
     this.etTaskDesc = etTaskDesc;
     this.etTaskTitle = etTaskTitle;
+    this.spinnerStatus = spinnerStatus;
     this.tvTaskDeadline = tvTaskDeadline;
   }
 
@@ -98,6 +103,12 @@ public final class ActivityAddTaskBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.spinnerStatus;
+      Spinner spinnerStatus = ViewBindings.findChildViewById(rootView, id);
+      if (spinnerStatus == null) {
+        break missingId;
+      }
+
       id = R.id.tvTaskDeadline;
       TextView tvTaskDeadline = ViewBindings.findChildViewById(rootView, id);
       if (tvTaskDeadline == null) {
@@ -105,7 +116,7 @@ public final class ActivityAddTaskBinding implements ViewBinding {
       }
 
       return new ActivityAddTaskBinding((LinearLayout) rootView, btnSaveTask, btnTaskDeadline,
-          etTaskDesc, etTaskTitle, tvTaskDeadline);
+          etTaskDesc, etTaskTitle, spinnerStatus, tvTaskDeadline);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

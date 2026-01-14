@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -29,18 +30,27 @@ public final class ActivityPaymentsBinding implements ViewBinding {
   public final EditText etAmount;
 
   @NonNull
+  public final ProgressBar pbBudgetProgress;
+
+  @NonNull
   public final RecyclerView rvPayments;
+
+  @NonNull
+  public final TextView tvProjectBudget;
 
   @NonNull
   public final TextView tvTotalEarnings;
 
   private ActivityPaymentsBinding(@NonNull LinearLayout rootView, @NonNull Button btnAddPayment,
-      @NonNull EditText etAmount, @NonNull RecyclerView rvPayments,
+      @NonNull EditText etAmount, @NonNull ProgressBar pbBudgetProgress,
+      @NonNull RecyclerView rvPayments, @NonNull TextView tvProjectBudget,
       @NonNull TextView tvTotalEarnings) {
     this.rootView = rootView;
     this.btnAddPayment = btnAddPayment;
     this.etAmount = etAmount;
+    this.pbBudgetProgress = pbBudgetProgress;
     this.rvPayments = rvPayments;
+    this.tvProjectBudget = tvProjectBudget;
     this.tvTotalEarnings = tvTotalEarnings;
   }
 
@@ -83,9 +93,21 @@ public final class ActivityPaymentsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.pbBudgetProgress;
+      ProgressBar pbBudgetProgress = ViewBindings.findChildViewById(rootView, id);
+      if (pbBudgetProgress == null) {
+        break missingId;
+      }
+
       id = R.id.rvPayments;
       RecyclerView rvPayments = ViewBindings.findChildViewById(rootView, id);
       if (rvPayments == null) {
+        break missingId;
+      }
+
+      id = R.id.tvProjectBudget;
+      TextView tvProjectBudget = ViewBindings.findChildViewById(rootView, id);
+      if (tvProjectBudget == null) {
         break missingId;
       }
 
@@ -96,7 +118,7 @@ public final class ActivityPaymentsBinding implements ViewBinding {
       }
 
       return new ActivityPaymentsBinding((LinearLayout) rootView, btnAddPayment, etAmount,
-          rvPayments, tvTotalEarnings);
+          pbBudgetProgress, rvPayments, tvProjectBudget, tvTotalEarnings);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

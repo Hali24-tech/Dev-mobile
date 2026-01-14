@@ -76,6 +76,7 @@ int animator mtrl_fab_hide_motion_spec 0x7f02001e
 int animator mtrl_fab_show_motion_spec 0x7f02001f
 int animator mtrl_fab_transformation_sheet_collapse_spec 0x7f020020
 int animator mtrl_fab_transformation_sheet_expand_spec 0x7f020021
+int array sort_options 0x7f140000
 int attr SharedValue 0x7f030000
 int attr SharedValueId 0x7f030001
 int attr actionBarDivider 0x7f030002
@@ -3191,6 +3192,7 @@ int id action_menu_presenter 0x7f080040
 int id action_mode_bar 0x7f080041
 int id action_mode_bar_stub 0x7f080042
 int id action_mode_close_button 0x7f080043
+int id action_test_notification 0x7f08022d
 int id action_text 0x7f080044
 int id actions 0x7f080045
 int id activity_chooser_view_content 0x7f080046
@@ -3231,13 +3233,16 @@ int id browser_actions_menu_items 0x7f080068
 int id browser_actions_menu_view 0x7f080069
 int id btnAddPayment 0x7f08006a
 int id btnDeadline 0x7f08006b
+int id btnEditProject 0x7f08022b
 int id btnLogin 0x7f08006c
+int id btnManualEntry 0x7f080224
 int id btnRegister 0x7f08006d
 int id btnSave 0x7f08006e
 int id btnSaveTask 0x7f08006f
 int id btnStartTimer 0x7f080070
 int id btnStopTimer 0x7f080071
 int id btnTaskDeadline 0x7f080072
+int id btnTaskOptions 0x7f080225
 int id btnViewPayments 0x7f080073
 int id btnViewTasks 0x7f080074
 int id btnViewTime 0x7f080075
@@ -3504,6 +3509,7 @@ int id parent_matrix 0x7f080179
 int id password_toggle 0x7f08017a
 int id path 0x7f08017b
 int id pathRelative 0x7f08017c
+int id pbBudgetProgress 0x7f080226
 int id peekHeight 0x7f08017d
 int id percent 0x7f08017e
 int id pin 0x7f08017f
@@ -3568,6 +3574,9 @@ int id snapMargins 0x7f0801b9
 int id south 0x7f0801ba
 int id spacer 0x7f0801bb
 int id special_effects_controller_view_tag 0x7f0801bc
+int id spinnerSort 0x7f080227
+int id spinnerStatus 0x7f080228
+int id spinnerTask 0x7f080229
 int id spline 0x7f0801bd
 int id split_action_bar 0x7f0801be
 int id spread 0x7f0801bf
@@ -3641,11 +3650,13 @@ int id tvDeadline 0x7f080202
 int id tvDetailClient 0x7f080203
 int id tvDetailDesc 0x7f080204
 int id tvDetailTitle 0x7f080205
+int id tvProjectBudget 0x7f08022a
 int id tvProjectName 0x7f080206
 int id tvRegister 0x7f080207
 int id tvSelectedDeadline 0x7f080208
 int id tvTaskDeadline 0x7f080209
 int id tvTaskTitle 0x7f08020a
+int id tvTitle 0x7f08022c
 int id tvTotalEarnings 0x7f08020b
 int id unchecked 0x7f08020c
 int id uniform 0x7f08020d
@@ -4070,9 +4081,7 @@ int string searchview_navigation_content_description 0x7f1000ba
 int string side_sheet_accessibility_pane_title 0x7f1000bb
 int string side_sheet_behavior 0x7f1000bc
 int string status_bar_notification_info_overflow 0x7f1000bd
-int string title_activity_login 0x7f1000be
-int string title_activity_main 0x7f1000bf
-int string title_activity_register 0x7f1000c0
+int string welcome_message 0x7f1000c1
 int style AlertDialog_AppCompat 0x7f110000
 int style AlertDialog_AppCompat_Light 0x7f110001
 int style Animation_AppCompat_Dialog 0x7f110002

@@ -1,5 +1,6 @@
 R_DEF: Internal format may change without notice
 local
+array sort_options
 color black
 color purple_200
 color purple_500
@@ -9,15 +10,19 @@ color teal_700
 color white
 drawable ic_launcher_foreground
 id action_logout
+id action_test_notification
 id btnAddPayment
 id btnDeadline
+id btnEditProject
 id btnLogin
+id btnManualEntry
 id btnRegister
 id btnSave
 id btnSaveTask
 id btnStartTimer
 id btnStopTimer
 id btnTaskDeadline
+id btnTaskOptions
 id btnViewPayments
 id btnViewTasks
 id btnViewTime
@@ -36,22 +41,28 @@ id etTaskDesc
 id etTaskTitle
 id fabAddProject
 id fabAddTask
+id pbBudgetProgress
 id progressBar
 id recyclerView
 id rvPayments
 id rvTasks
 id rvTimeEntries
+id spinnerSort
+id spinnerStatus
+id spinnerTask
 id toolbar
 id tvClientName
 id tvDeadline
 id tvDetailClient
 id tvDetailDesc
 id tvDetailTitle
+id tvProjectBudget
 id tvProjectName
 id tvRegister
 id tvSelectedDeadline
 id tvTaskDeadline
 id tvTaskTitle
+id tvTitle
 id tvTotalEarnings
 layout activity_add_project
 layout activity_add_task
@@ -73,9 +84,7 @@ string google_app_id
 string google_crash_reporting_api_key
 string google_storage_bucket
 string project_id
-string title_activity_login
-string title_activity_main
-string title_activity_register
+string welcome_message
 style Theme.FreelancerTaskManager
 xml backup_rules
 xml data_extraction_rules

@@ -240,6 +240,152 @@ public final class ProjectDao_Impl implements ProjectDao {
   }
 
   @Override
+  public LiveData<List<Project>> getProjectsForUserSortedByDeadline(final String userId) {
+    final String _sql = "SELECT * FROM projects WHERE userId = ? ORDER BY deadline ASC";
+    final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
+    int _argIndex = 1;
+    if (userId == null) {
+      _statement.bindNull(_argIndex);
+    } else {
+      _statement.bindString(_argIndex, userId);
+    }
+    return __db.getInvalidationTracker().createLiveData(new String[] {"projects"}, false, new Callable<List<Project>>() {
+      @Override
+      @Nullable
+      public List<Project> call() throws Exception {
+        final Cursor _cursor = DBUtil.query(__db, _statement, false, null);
+        try {
+          final int _cursorIndexOfId = CursorUtil.getColumnIndexOrThrow(_cursor, "id");
+          final int _cursorIndexOfFirestoreId = CursorUtil.getColumnIndexOrThrow(_cursor, "firestoreId");
+          final int _cursorIndexOfUserId = CursorUtil.getColumnIndexOrThrow(_cursor, "userId");
+          final int _cursorIndexOfName = CursorUtil.getColumnIndexOrThrow(_cursor, "name");
+          final int _cursorIndexOfClient = CursorUtil.getColumnIndexOrThrow(_cursor, "client");
+          final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
+          final int _cursorIndexOfBudget = CursorUtil.getColumnIndexOrThrow(_cursor, "budget");
+          final int _cursorIndexOfDeadline = CursorUtil.getColumnIndexOrThrow(_cursor, "deadline");
+          final int _cursorIndexOfCreatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "createdAt");
+          final List<Project> _result = new ArrayList<Project>(_cursor.getCount());
+          while (_cursor.moveToNext()) {
+            final Project _item;
+            _item = new Project();
+            _item.id = _cursor.getInt(_cursorIndexOfId);
+            if (_cursor.isNull(_cursorIndexOfFirestoreId)) {
+              _item.firestoreId = null;
+            } else {
+              _item.firestoreId = _cursor.getString(_cursorIndexOfFirestoreId);
+            }
+            if (_cursor.isNull(_cursorIndexOfUserId)) {
+              _item.userId = null;
+            } else {
+              _item.userId = _cursor.getString(_cursorIndexOfUserId);
+            }
+            if (_cursor.isNull(_cursorIndexOfName)) {
+              _item.name = null;
+            } else {
+              _item.name = _cursor.getString(_cursorIndexOfName);
+            }
+            if (_cursor.isNull(_cursorIndexOfClient)) {
+              _item.client = null;
+            } else {
+              _item.client = _cursor.getString(_cursorIndexOfClient);
+            }
+            if (_cursor.isNull(_cursorIndexOfDescription)) {
+              _item.description = null;
+            } else {
+              _item.description = _cursor.getString(_cursorIndexOfDescription);
+            }
+            _item.budget = _cursor.getDouble(_cursorIndexOfBudget);
+            _item.deadline = _cursor.getLong(_cursorIndexOfDeadline);
+            _item.createdAt = _cursor.getLong(_cursorIndexOfCreatedAt);
+            _result.add(_item);
+          }
+          return _result;
+        } finally {
+          _cursor.close();
+        }
+      }
+
+      @Override
+      protected void finalize() {
+        _statement.release();
+      }
+    });
+  }
+
+  @Override
+  public LiveData<List<Project>> getProjectsForUserSortedByName(final String userId) {
+    final String _sql = "SELECT * FROM projects WHERE userId = ? ORDER BY name ASC";
+    final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
+    int _argIndex = 1;
+    if (userId == null) {
+      _statement.bindNull(_argIndex);
+    } else {
+      _statement.bindString(_argIndex, userId);
+    }
+    return __db.getInvalidationTracker().createLiveData(new String[] {"projects"}, false, new Callable<List<Project>>() {
+      @Override
+      @Nullable
+      public List<Project> call() throws Exception {
+        final Cursor _cursor = DBUtil.query(__db, _statement, false, null);
+        try {
+          final int _cursorIndexOfId = CursorUtil.getColumnIndexOrThrow(_cursor, "id");
+          final int _cursorIndexOfFirestoreId = CursorUtil.getColumnIndexOrThrow(_cursor, "firestoreId");
+          final int _cursorIndexOfUserId = CursorUtil.getColumnIndexOrThrow(_cursor, "userId");
+          final int _cursorIndexOfName = CursorUtil.getColumnIndexOrThrow(_cursor, "name");
+          final int _cursorIndexOfClient = CursorUtil.getColumnIndexOrThrow(_cursor, "client");
+          final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
+          final int _cursorIndexOfBudget = CursorUtil.getColumnIndexOrThrow(_cursor, "budget");
+          final int _cursorIndexOfDeadline = CursorUtil.getColumnIndexOrThrow(_cursor, "deadline");
+          final int _cursorIndexOfCreatedAt = CursorUtil.getColumnIndexOrThrow(_cursor, "createdAt");
+          final List<Project> _result = new ArrayList<Project>(_cursor.getCount());
+          while (_cursor.moveToNext()) {
+            final Project _item;
+            _item = new Project();
+            _item.id = _cursor.getInt(_cursorIndexOfId);
+            if (_cursor.isNull(_cursorIndexOfFirestoreId)) {
+              _item.firestoreId = null;
+            } else {
+              _item.firestoreId = _cursor.getString(_cursorIndexOfFirestoreId);
+            }
+            if (_cursor.isNull(_cursorIndexOfUserId)) {
+              _item.userId = null;
+            } else {
+              _item.userId = _cursor.getString(_cursorIndexOfUserId);
+            }
+            if (_cursor.isNull(_cursorIndexOfName)) {
+              _item.name = null;
+            } else {
+              _item.name = _cursor.getString(_cursorIndexOfName);
+            }
+            if (_cursor.isNull(_cursorIndexOfClient)) {
+              _item.client = null;
+            } else {
+              _item.client = _cursor.getString(_cursorIndexOfClient);
+            }
+            if (_cursor.isNull(_cursorIndexOfDescription)) {
+              _item.description = null;
+            } else {
+              _item.description = _cursor.getString(_cursorIndexOfDescription);
+            }
+            _item.budget = _cursor.getDouble(_cursorIndexOfBudget);
+            _item.deadline = _cursor.getLong(_cursorIndexOfDeadline);
+            _item.createdAt = _cursor.getLong(_cursorIndexOfCreatedAt);
+            _result.add(_item);
+          }
+          return _result;
+        } finally {
+          _cursor.close();
+        }
+      }
+
+      @Override
+      protected void finalize() {
+        _statement.release();
+      }
+    });
+  }
+
+  @Override
   public LiveData<Project> getProjectById(final int projectId) {
     final String _sql = "SELECT * FROM projects WHERE id = ?";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);

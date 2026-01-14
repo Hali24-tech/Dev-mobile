@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_add_project.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_add_project.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_add_task.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_add_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\fragment_task_list.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\fragment_task_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_project_detail.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_project_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_payments.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_payments.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\item_task.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_time_tracking.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_time_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\fragment_project_list.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\fragment_project_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:/layout/activity_main.xml",
+        "source": "com.yourpackage.freelancetaskmanager.app-main-7:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-mergeDebugResources-4:\\layout\\item_project.xml",
+        "source": "C:\\Users\\dell\\.gradle\\daemon\\9.0-milestone-1\\com.yourpackage.freelancetaskmanager.app-main-7:\\layout\\item_project.xml"
+    }
+]

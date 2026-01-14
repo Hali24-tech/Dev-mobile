@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Freelancer Task Manager</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_register">Register</string>
+    <string name="title_activity_main">Dashboard</string>
+    <!-- Add other strings as needed -->
+</resources>

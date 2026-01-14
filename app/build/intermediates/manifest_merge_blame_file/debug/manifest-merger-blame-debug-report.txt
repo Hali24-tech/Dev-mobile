@@ -1,0 +1,640 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.yourpackage.freelancetaskmanager"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:7:5-77
+13-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+14-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:8:5-79
+14-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:8:22-76
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:5-68
+15-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:22-65
+16    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+16-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+16-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:22-78
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:5-77
+17-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:22-74
+18    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+18-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:26:5-110
+18-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:26:22-107
+19    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+19-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:25:5-79
+19-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:25:22-76
+20    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+20-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:26:5-88
+20-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:26:22-85
+21    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+21-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:27:5-82
+21-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:27:22-79
+22    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+22-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\c724975b2d16dc8634b6f40ca8167332\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+22-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\c724975b2d16dc8634b6f40ca8167332\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+23
+24    <permission
+24-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+25        android:name="com.yourpackage.freelancetaskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.yourpackage.freelancetaskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:10:5-40:19
+31        android:name="com.yourpackage.freelancetaskmanager.FreelancerTaskManagerApp"
+31-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:11:9-49
+32        android:allowBackup="true"
+32-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:12:9-35
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\82531bb8caa59baf2c85876cbb7c886d\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+34        android:dataExtractionRules="@xml/data_extraction_rules"
+34-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:13:9-65
+35        android:debuggable="true"
+36        android:extractNativeLibs="false"
+37        android:fullBackupContent="@xml/backup_rules"
+37-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:14:9-54
+38        android:icon="@drawable/ic_launcher_foreground"
+38-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:15:9-56
+39        android:label="@string/app_name"
+39-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:16:9-41
+40        android:roundIcon="@drawable/ic_launcher_foreground"
+40-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:17:9-61
+41        android:supportsRtl="true"
+41-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:18:9-35
+42        android:testOnly="true"
+43        android:theme="@style/Theme.FreelancerTaskManager"
+43-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:19:9-59
+44        android:usesCleartextTraffic="true" >
+44-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:20:9-44
+45        <activity
+45-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:23:9-30:20
+46            android:name="com.yourpackage.freelancetaskmanager.ui.auth.LoginActivity"
+46-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:24:13-50
+47            android:exported="true" >
+47-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:25:13-36
+48            <intent-filter>
+48-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:26:13-29:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:27:17-69
+49-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:27:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:28:17-77
+51-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:28:27-74
+52            </intent-filter>
+53        </activity>
+54        <activity android:name="com.yourpackage.freelancetaskmanager.ui.auth.RegisterActivity" />
+54-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:32:9-62
+54-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:32:19-59
+55        <activity android:name="com.yourpackage.freelancetaskmanager.ui.main.MainActivity" />
+55-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:33:9-58
+55-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:33:19-55
+56        <activity android:name="com.yourpackage.freelancetaskmanager.ui.project.AddProjectActivity" />
+56-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:34:9-67
+56-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:34:19-64
+57        <activity android:name="com.yourpackage.freelancetaskmanager.ui.project.ProjectDetailActivity" />
+57-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:35:9-70
+57-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:35:19-67
+58        <activity android:name="com.yourpackage.freelancetaskmanager.ui.task.AddTaskActivity" />
+58-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:36:9-61
+58-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:36:19-58
+59        <activity android:name="com.yourpackage.freelancetaskmanager.ui.time.TimeTrackingActivity" />
+59-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:37:9-66
+59-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:37:19-63
+60        <activity android:name="com.yourpackage.freelancetaskmanager.ui.payment.PaymentsActivity" />
+60-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:38:9-65
+60-->C:\Users\dell\.gemini\antigravity\scratch\FreelancerTaskManager\app\src\main\AndroidManifest.xml:38:19-62
+61
+62        <provider
+62-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+63            android:name="androidx.startup.InitializationProvider"
+63-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:30:13-67
+64            android:authorities="com.yourpackage.freelancetaskmanager.androidx-startup"
+64-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:31:13-68
+65            android:exported="false" >
+65-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:32:13-37
+66            <meta-data
+66-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+67                android:name="androidx.work.WorkManagerInitializer"
+67-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:35:17-68
+68                android:value="androidx.startup" />
+68-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:36:17-49
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\0181f27c7b438dd386c3779de8239639\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\0181f27c7b438dd386c3779de8239639\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\0181f27c7b438dd386c3779de8239639\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\2f8b5a36de14c65a2216ee6ca5073456\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\2f8b5a36de14c65a2216ee6ca5073456\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\2f8b5a36de14c65a2216ee6ca5073456\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+77                android:value="androidx.startup" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+78        </provider>
+79
+80        <service
+80-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+81            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+81-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+82            android:directBootAware="false"
+82-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+83            android:enabled="@bool/enable_system_alarm_service_default"
+83-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+84            android:exported="false" />
+84-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+85        <service
+85-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+86            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+86-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+87            android:directBootAware="false"
+87-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+88            android:enabled="@bool/enable_system_job_service_default"
+88-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+89            android:exported="true"
+89-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+90            android:permission="android.permission.BIND_JOB_SERVICE" />
+90-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+91        <service
+91-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+92            android:name="androidx.work.impl.foreground.SystemForegroundService"
+92-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+93            android:directBootAware="false"
+93-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+94            android:enabled="@bool/enable_system_foreground_service_default"
+94-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+95            android:exported="false" />
+95-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+96
+97        <receiver
+97-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+98            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+98-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+99            android:directBootAware="false"
+99-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+100            android:enabled="true"
+100-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+101            android:exported="false" />
+101-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+102        <receiver
+102-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+103            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+103-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+104            android:directBootAware="false"
+104-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+105            android:enabled="false"
+105-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+106            android:exported="false" >
+106-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+107            <intent-filter>
+107-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+108                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+108-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+108-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+109                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+109-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+109-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+110            </intent-filter>
+111        </receiver>
+112        <receiver
+112-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+113            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+113-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+114            android:directBootAware="false"
+114-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+115            android:enabled="false"
+115-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+116            android:exported="false" >
+116-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+117            <intent-filter>
+117-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+118                <action android:name="android.intent.action.BATTERY_OKAY" />
+118-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+118-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+119                <action android:name="android.intent.action.BATTERY_LOW" />
+119-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+119-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+120            </intent-filter>
+121        </receiver>
+122        <receiver
+122-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+123            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+123-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+124            android:directBootAware="false"
+124-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+125            android:enabled="false"
+125-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+126            android:exported="false" >
+126-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+127            <intent-filter>
+127-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+128                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+128-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+128-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+129                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+129-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+129-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+130            </intent-filter>
+131        </receiver>
+132        <receiver
+132-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+133            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+133-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+134            android:directBootAware="false"
+134-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+135            android:enabled="false"
+135-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+136            android:exported="false" >
+136-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+137            <intent-filter>
+137-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+138                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+138-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:17-79
+138-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:25-76
+139            </intent-filter>
+140        </receiver>
+141        <receiver
+141-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+142            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+142-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+143            android:directBootAware="false"
+143-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+144            android:enabled="false"
+144-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+145            android:exported="false" >
+145-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+146            <intent-filter>
+146-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+147                <action android:name="android.intent.action.BOOT_COMPLETED" />
+147-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:17-79
+147-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:25-76
+148                <action android:name="android.intent.action.TIME_SET" />
+148-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+148-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+149                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+149-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+149-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+150            </intent-filter>
+151        </receiver>
+152        <receiver
+152-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+153            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+153-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+154            android:directBootAware="false"
+154-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+155            android:enabled="@bool/enable_system_alarm_service_default"
+155-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+156            android:exported="false" >
+156-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+157            <intent-filter>
+157-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+158                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+158-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+158-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+159            </intent-filter>
+160        </receiver>
+161        <receiver
+161-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+162            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+162-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+163            android:directBootAware="false"
+163-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+164            android:enabled="true"
+164-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+165            android:exported="true"
+165-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+166            android:permission="android.permission.DUMP" >
+166-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+167            <intent-filter>
+167-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+168                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+168-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+168-->[androidx.work:work-runtime:2.9.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\b4eb7b4c001d415cb863bfae7bec19ff\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+169            </intent-filter>
+170        </receiver>
+171
+172        <activity
+172-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
+173            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+173-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
+174            android:excludeFromRecents="true"
+174-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
+175            android:exported="true"
+175-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
+176            android:launchMode="singleTask"
+176-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
+177            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+177-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
+178            <intent-filter>
+178-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
+179                <action android:name="android.intent.action.VIEW" />
+179-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:36:17-69
+179-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:36:25-66
+180
+181                <category android:name="android.intent.category.DEFAULT" />
+181-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:38:17-76
+181-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:38:27-73
+182                <category android:name="android.intent.category.BROWSABLE" />
+182-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:39:17-78
+182-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:39:27-75
+183
+184                <data
+184-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:41:17-44:51
+185                    android:host="firebase.auth"
+185-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:42:21-49
+186                    android:path="/"
+186-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:43:21-37
+187                    android:scheme="genericidp" />
+187-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:44:21-48
+188            </intent-filter>
+189        </activity>
+190        <activity
+190-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
+191            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+191-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
+192            android:excludeFromRecents="true"
+192-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
+193            android:exported="true"
+193-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
+194            android:launchMode="singleTask"
+194-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
+195            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+195-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
+196            <intent-filter>
+196-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
+197                <action android:name="android.intent.action.VIEW" />
+197-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:36:17-69
+197-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:36:25-66
+198
+199                <category android:name="android.intent.category.DEFAULT" />
+199-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:38:17-76
+199-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:38:27-73
+200                <category android:name="android.intent.category.BROWSABLE" />
+200-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:39:17-78
+200-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:39:27-75
+201
+202                <data
+202-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:41:17-44:51
+203                    android:host="firebase.auth"
+203-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:42:21-49
+204                    android:path="/"
+204-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:43:21-37
+205                    android:scheme="recaptcha" />
+205-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:44:21-48
+206            </intent-filter>
+207        </activity>
+208
+209        <service
+209-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
+210            android:name="com.google.firebase.components.ComponentDiscoveryService"
+210-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
+211            android:directBootAware="true"
+211-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+212            android:exported="false" >
+212-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
+213            <meta-data
+213-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
+214                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+214-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
+215                android:value="com.google.firebase.components.ComponentRegistrar" />
+215-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e0ee5edfb8c22b135b9247672b2d9df4\transformed\jetified-firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
+216            <meta-data
+216-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:17:13-19:85
+217                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+217-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:18:17-122
+218                android:value="com.google.firebase.components.ComponentRegistrar" />
+218-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:19:17-82
+219            <meta-data
+219-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:20:13-22:85
+220                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+220-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:21:17-111
+221                android:value="com.google.firebase.components.ComponentRegistrar" />
+221-->[com.google.firebase:firebase-firestore:26.0.2] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\23b98ef7ac7add53ce316439aa5eb0e0\transformed\jetified-firebase-firestore-26.0.2\AndroidManifest.xml:22:17-82
+222            <meta-data
+222-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:33:13-35:85
+223                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+223-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:34:17-139
+224                android:value="com.google.firebase.components.ComponentRegistrar" />
+224-->[com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\7260228b8baf9ccea827cb7b241f0235\transformed\jetified-play-services-measurement-api-23.0.0\AndroidManifest.xml:35:17-82
+225            <meta-data
+225-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:15:13-17:85
+226                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+226-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:16:17-130
+227                android:value="com.google.firebase.components.ComponentRegistrar" />
+227-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:17:17-82
+228            <meta-data
+228-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:18:13-20:85
+229                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+229-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:19:17-127
+230                android:value="com.google.firebase.components.ComponentRegistrar" />
+230-->[com.google.firebase:firebase-installations:19.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\cd684238578577e987213946e35a32e1\transformed\jetified-firebase-installations-19.0.1\AndroidManifest.xml:20:17-82
+231            <meta-data
+231-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+232                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+232-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+233                android:value="com.google.firebase.components.ComponentRegistrar" />
+233-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+234        </service>
+235
+236        <receiver
+236-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:29:9-33:20
+237            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+237-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:30:13-85
+238            android:enabled="true"
+238-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:31:13-35
+239            android:exported="false" >
+239-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:32:13-37
+240        </receiver>
+241
+242        <service
+242-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:35:9-38:40
+243            android:name="com.google.android.gms.measurement.AppMeasurementService"
+243-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:36:13-84
+244            android:enabled="true"
+244-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:37:13-35
+245            android:exported="false" />
+245-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:38:13-37
+246        <service
+246-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:39:9-43:72
+247            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+247-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:40:13-87
+248            android:enabled="true"
+248-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:41:13-35
+249            android:exported="false"
+249-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:42:13-37
+250            android:permission="android.permission.BIND_JOB_SERVICE" />
+250-->[com.google.android.gms:play-services-measurement:23.0.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\1bcad5ff292bca6429819fb4b1cb5a22\transformed\jetified-play-services-measurement-23.0.0\AndroidManifest.xml:43:13-69
+251        <service
+251-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+252            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+252-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+253            android:enabled="true"
+253-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+254            android:exported="false" >
+254-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+255            <meta-data
+255-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+256                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+256-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+257                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+257-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+258        </service>
+259
+260        <activity
+260-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+261            android:name="androidx.credentials.playservices.HiddenActivity"
+261-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+262            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+262-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+263            android:enabled="true"
+263-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+264            android:exported="false"
+264-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+265            android:fitsSystemWindows="true"
+265-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+266            android:theme="@style/Theme.Hidden" >
+266-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\930427da5893908d0714e7a74acf7ebb\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+267        </activity>
+268        <activity
+268-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+269            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+269-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+270            android:excludeFromRecents="true"
+270-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+271            android:exported="false"
+271-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+272            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+272-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+273        <!--
+274            Service handling Google Sign-In user revocation. For apps that do not integrate with
+275            Google Sign-In, this service will never be started.
+276        -->
+277        <service
+277-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+278            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+278-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+279            android:exported="true"
+279-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+280            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+280-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+281            android:visibleToInstantApps="true" />
+281-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\e1b2424f4a41039a91801f242b6b5e8b\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+282
+283        <provider
+283-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+284            android:name="com.google.firebase.provider.FirebaseInitProvider"
+284-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+285            android:authorities="com.yourpackage.freelancetaskmanager.firebaseinitprovider"
+285-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+286            android:directBootAware="true"
+286-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+287            android:exported="false"
+287-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+288            android:initOrder="100" />
+288-->[com.google.firebase:firebase-common:22.0.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4c3423bc009ff830f583e2a8b04e46b3\transformed\jetified-firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+289
+290        <uses-library
+290-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ebfeca6d6a6032046e52b4d7990332e6\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
+291            android:name="android.ext.adservices"
+291-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ebfeca6d6a6032046e52b4d7990332e6\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:24:13-50
+292            android:required="false" />
+292-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ebfeca6d6a6032046e52b4d7990332e6\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:25:13-37
+293
+294        <service
+294-->[androidx.room:room-runtime:2.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\96e5c773672b8f506aa34e33356a306e\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+295            android:name="androidx.room.MultiInstanceInvalidationService"
+295-->[androidx.room:room-runtime:2.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\96e5c773672b8f506aa34e33356a306e\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+296            android:directBootAware="true"
+296-->[androidx.room:room-runtime:2.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\96e5c773672b8f506aa34e33356a306e\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+297            android:exported="false" />
+297-->[androidx.room:room-runtime:2.6.1] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\96e5c773672b8f506aa34e33356a306e\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+298
+299        <activity
+299-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4db341b2b48215dafdb27b2bc63df5f8\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+300            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+300-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4db341b2b48215dafdb27b2bc63df5f8\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+301            android:exported="false"
+301-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4db341b2b48215dafdb27b2bc63df5f8\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+302            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+302-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\4db341b2b48215dafdb27b2bc63df5f8\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+303
+304        <meta-data
+304-->[com.google.android.gms:play-services-basement:18.8.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\40b542bbce336b70618cee8ad1a50050\transformed\jetified-play-services-basement-18.8.0\AndroidManifest.xml:21:9-23:69
+305            android:name="com.google.android.gms.version"
+305-->[com.google.android.gms:play-services-basement:18.8.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\40b542bbce336b70618cee8ad1a50050\transformed\jetified-play-services-basement-18.8.0\AndroidManifest.xml:22:13-58
+306            android:value="@integer/google_play_services_version" />
+306-->[com.google.android.gms:play-services-basement:18.8.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\40b542bbce336b70618cee8ad1a50050\transformed\jetified-play-services-basement-18.8.0\AndroidManifest.xml:23:13-66
+307
+308        <receiver
+308-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+309            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+309-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+310            android:directBootAware="false"
+310-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+311            android:enabled="true"
+311-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+312            android:exported="true"
+312-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+313            android:permission="android.permission.DUMP" >
+313-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+314            <intent-filter>
+314-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+315                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+315-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+315-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+316            </intent-filter>
+317            <intent-filter>
+317-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+318                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+318-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+318-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+319            </intent-filter>
+320            <intent-filter>
+320-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+321                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+321-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+321-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+322            </intent-filter>
+323            <intent-filter>
+323-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+324                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+324-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+324-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\edf1e4cb892dd5020c7c16b8d4aafbfb\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+325            </intent-filter>
+326        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+327        <activity
+327-->[com.google.android.play:core-common:2.0.3] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ef31d10e32d69f53fa0caea8dbed6c23\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+328            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+328-->[com.google.android.play:core-common:2.0.3] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ef31d10e32d69f53fa0caea8dbed6c23\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+329            android:exported="false"
+329-->[com.google.android.play:core-common:2.0.3] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ef31d10e32d69f53fa0caea8dbed6c23\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+330            android:stateNotNeeded="true"
+330-->[com.google.android.play:core-common:2.0.3] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ef31d10e32d69f53fa0caea8dbed6c23\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+331            android:theme="@style/Theme.PlayCore.Transparent" />
+331-->[com.google.android.play:core-common:2.0.3] C:\Users\dell\.gradle\caches\9.0-milestone-1\transforms\ef31d10e32d69f53fa0caea8dbed6c23\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+332    </application>
+333
+334</manifest>

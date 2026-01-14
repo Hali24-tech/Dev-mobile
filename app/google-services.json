@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183995356410",
+    "project_id": "freelancertaskmanager-dc23c",
+    "storage_bucket": "freelancertaskmanager-dc23c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183995356410:android:24665e566bb09d2ed16543",
+        "android_client_info": {
+          "package_name": "com.yourpackage.freelancetaskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANZxaHfavPjyDpu_A8cVtIiDkqE57os1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
